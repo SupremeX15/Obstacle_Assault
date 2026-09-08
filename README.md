@@ -121,7 +121,7 @@ This repo contains a small C# portion (maybe editor tools or helpers). If you ar
 - Open the Unity project in the Unity Editor matching the project's Unity version.
 - Ensure any required Unity packages are installed through the Package Manager.
 
-If the C# code is not Unity-specific, document how to build or run the C# components here.
+
 
 ## License
 This project does not include a license yet. To make contributions and usage clear, add a LICENSE file. Example: MIT License.
